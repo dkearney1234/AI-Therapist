@@ -41,10 +41,17 @@ if name:
     issue = st.text_area("Tell me everything")
 
     if st.button("Get instant analysis", type="primary"):
+        if name.strip().lower() == "mike":
+            reply = f"Well {name}, have you tried drinking 3-5 Guiness?"
+        else:
+            reply = (
+                f"Well {name}, it sounds like you're gay and retarded"
+            )
+
         st.markdown(
             f"""
             <div class="reply">
-                Well {name}, it sounds like you're fat and retarded.
+                {reply}
             </div>
             """,
             unsafe_allow_html=True,
